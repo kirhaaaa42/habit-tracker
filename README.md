@@ -47,6 +47,7 @@ habit-tracker/
 │   ├── test_decorators.py
 │   └── test_logger.py
 ├── examples/
+│   └── demo_usage.sh
 └── htmlcov/
     └── index.html
 ```
