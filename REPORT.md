@@ -232,4 +232,4 @@ python -m timeit -n 1000 -r 5 -s "from habit_tracker.analyzers import calculate_
 **Направление:** ИКНТ, ПГНИУ  
 **Вариант:** № 4  
 **Учебная группа:** ИТ-2  
-**Репозиторий GitHub:** будет добавлена ссылка после публикации проекта.
+**Репозиторий GitHub:** github.com/kirhaaaa42/habit-tracker

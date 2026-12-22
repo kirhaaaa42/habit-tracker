@@ -193,4 +193,4 @@ python -m cProfile -s cumulative main.py --mode stats
 **Автор:** Кира Собянина  
 **Направление:** ИКНТ, ПГНИУ  
 **Учебная группа:** ИТ-2  
-**GitHub:** ссылка на публичный репозиторий будет добавлена после публикации проекта.
+**GitHub:** github.com/kirhaaaa42/habit-tracker
